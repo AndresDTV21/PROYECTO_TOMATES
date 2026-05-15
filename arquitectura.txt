@@ -1,0 +1,184 @@
+==============================
+ARQUITECTURA DEL SISTEMA
+PROYECTO TOMATES IoT
+==============================
+
+
+[ TARJETA EMBEBIDA ]
+
+- Raspberry Pi Pico 2 W
+- Microcontrolador RP2350
+- Comunicación Wi-Fi integrada
+- GPIO digital y analógico
+- Programación en C++
+
+
+[ ENTORNO DE DESARROLLO ]
+
+- Visual Studio Code
+- PlatformIO IDE
+- Lenguaje C++
+- GitHub para control de versiones
+
+
+[ ENTORNO IoT ]
+
+- Firebase Realtime Database
+- Comunicación HTTPS
+- Serialización JSON
+- Monitoreo remoto en tiempo real
+
+
+[ DASHBOARD WEB ]
+
+- HTML
+- CSS
+- JavaScript
+- Chart.js
+- Firebase SDK
+
+
+[ SENSORES IMPLEMENTADOS ]
+
+1. DHT11
+
+Variables:
+- Temperatura ambiente
+- Humedad relativa
+
+Características:
+- Sensor digital
+- Alimentación 3.3V
+- Comunicación GPIO digital
+- Bajo consumo energético
+
+Uso:
+- Monitoreo ambiental
+- Activación lógica del sistema térmico
+
+
+[ SENSORES FUTUROS ]
+
+1. Sensor humedad sustrato
+
+Tipo:
+- Capacitivo/electroquímico
+
+Variables:
+- Humedad del suelo
+
+Características:
+- Lectura analógica
+- Compatible 3.3V
+- Baja corrosión
+
+Uso:
+- Activación automática del sistema de riego
+
+
+[ ACTUADORES IMPLEMENTADOS ]
+
+- Actuadores virtuales mediante dashboard
+- Estado lógico de ventilación
+- Estado lógico de riego
+
+
+[ ACTUADORES FUTUROS ]
+
+1. Ventilador DC
+
+Función:
+- Regulación térmica
+- Extracción de calor
+
+Control:
+- MOSFET
+
+
+2. Sistema de riego
+
+Componentes:
+- Bomba de agua DC
+- Goteros
+- Mangueras
+- Filtro hidráulico
+
+Control:
+- MOSFET
+
+
+3. Servomotor MG995
+
+Función:
+- Apertura/cierre de ventilación
+- Regulación térmica mecánica
+
+Control:
+- PWM
+
+
+[ ETAPA DE POTENCIA ]
+
+- MOSFET
+- Compatibilidad lógica 3.3V
+- Aislamiento de potencia
+- Protección microcontrolador
+
+
+[ VARIABLES DEL SISTEMA ]
+
+Entradas:
+- Temperatura ambiente
+- Humedad relativa
+- Humedad sustrato
+
+Salidas:
+- Estado ventilador
+- Estado riego
+- Estado servomotor
+
+
+[ LOGICA EMBEBIDA ]
+
+- Control por umbrales
+- Histéresis
+- Temporización no bloqueante
+- Comunicación IoT
+- Registro histórico
+
+
+[ PARAMETROS ACTUALES ]
+
+Temperatura:
+- Activación ventilación > 30°C
+
+Humedad:
+- Activación riego < 60%
+
+
+[ BASE DE DATOS ]
+
+Firebase:
+
+/actual
+/historico
+
+
+[ GEOMETRIA DEL PROTOTIPO ]
+
+- Forma rombo/diamante
+- 40x40x40x40 cm
+- Altura 15 cm
+
+
+[ CULTIVO ]
+
+- Tomate
+
+
+[ CONTROL DE VERSIONES ]
+
+- Git
+- GitHub
+- Commits progresivos
+- Evidencias técnicas

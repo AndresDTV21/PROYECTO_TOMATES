@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Cultivo Tomates</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script type="module" src="script.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Dashboard IoT - Cultivo de Tomates</h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>Temperatura</h2>
+                <p id="temperatura">-- °C</p>
+            </div>
+
+            <div class="card">
+                <h2>Humedad</h2>
+                <p id="humedad">-- %</p>
+            </div>
+
+        </div>
+
+        <div class="actuadores">
+
+            <div class="actuador" id="ventiladorBox">
+                <h2>Ventilador</h2>
+                <p id="ventiladorEstado">OFF</p>
+            </div>
+
+            <div class="actuador" id="riegoBox">
+                <h2>Riego</h2>
+                <p id="riegoEstado">OFF</p>
+            </div>
+
+        </div>
+
+        <div class="grafica-container">
+
+            <canvas id="grafica"></canvas>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

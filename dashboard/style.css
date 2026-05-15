@@ -1,0 +1,68 @@
+body {
+
+    margin: 0;
+    padding: 0;
+    background: #101418;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+
+    width: 90%;
+    margin: auto;
+    padding-top: 30px;
+}
+
+h1 {
+
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cards {
+
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+
+    background: #1c2228;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+}
+
+.card p {
+
+    font-size: 2rem;
+}
+
+.actuadores {
+
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.actuador {
+
+    background: #1c2228;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.grafica-container {
+
+    margin-top: 50px;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+}
